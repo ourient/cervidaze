@@ -4,6 +4,9 @@ const { DateTime } = require('luxon');
 // Tells Eleventy to look for the RSS plugin
 const pluginRss = require("@11ty/eleventy-plugin-rss");
 
+// Tells Eleventy to look for the auto cache buster plugin
+const eleventyAutoCacheBuster = require("eleventy-auto-cache-buster");
+
 module.exports = function (eleventyConfig) {
   // This will stop the default behaviour of foo.html being turned into foo/index.html
   eleventyConfig.addGlobalData("permalink", "{{ page.filePathStem }}.html");
@@ -26,6 +29,9 @@ module.exports = function (eleventyConfig) {
     return DateTime.fromJSDate(dateObj, { zone: "utc" }).toFormat(
       'L/dd/yy'
     );
+
+  // Load the auto cache buster plugin
+  eleventyConfig.addPlugin(eleventyAutoCacheBuster);
   });
 
   return {
