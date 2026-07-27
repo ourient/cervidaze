@@ -211,7 +211,7 @@ input[type=range]::-moz-range-thumb {
 @media only screen and (orientation:portrait) {
 
     #antlers {
-        max-width: 75%;
+        max-width: 70%;
     }
 
     .c-text {

@@ -52,6 +52,12 @@ const contactLinks = [
 =============== */
 
 const posts = [
+		{
+	"title": `a day is a year`,
+	"filename": `2026-07-26-adayisayear`,
+	"tags": [`update`],
+	},
+
 	{
 	"title": `but not unchanged`,
 	"filename": `2026-06-30-but-not-unchanged`,

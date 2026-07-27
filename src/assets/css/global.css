@@ -47,7 +47,7 @@ body {
 
 .container {
     max-width: 1150px;
-    margin: 14em auto 4em;
+    margin: 10em auto;
 }
 
 img {
@@ -266,7 +266,7 @@ nav {
 
 footer {
     width: fit-content;
-    margin: 0 auto 20rem;
+    margin: 0 auto -10rem;
 
     li {
         padding-inline: .2rem;
