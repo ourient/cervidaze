@@ -3,6 +3,8 @@ title: but not unchanged
 description: i made it out finally.
 date: 2026-06-30
 permalink: blog/posts/2026-06-30-but-not-unchanged.html
+tags:
+- update
 ---
 
 i made it out finally.

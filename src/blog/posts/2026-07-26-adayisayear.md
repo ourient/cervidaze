@@ -3,6 +3,8 @@ title: a day is a year
 description: my maternal grandmother passed away softly yesterday at 1:47 am. she gave us a lot of time to make peace with it.
 date: 2026-07-26
 permalink: blog/posts/2026-07-26-adayisayear.html
+tags:
+- update
 ---
 
 <small>cw: family death</small>

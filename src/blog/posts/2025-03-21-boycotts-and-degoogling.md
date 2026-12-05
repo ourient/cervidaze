@@ -3,6 +3,8 @@ title: boycotts and degoogling
 description: lately, i've been making an effort to remove myself from as many google products as possible. i made the browser switch from chrome to firefox about two years ago, but it wasn't until i saw a post by ykreborn that i decided to start migrating the rest of my dependencies.
 date: 2025-03-21
 permalink: blog/posts/2025-03-21-boycotts-and-degoogling.html
+tags:
+- reference
 ---
 <p>lately, i&apos;ve been making an effort to remove myself from as many google products as possible. i made
 	the browser switch from chrome to firefox about two years ago, but it wasn&apos;t until i saw a post by

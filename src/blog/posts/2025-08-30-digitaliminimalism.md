@@ -3,6 +3,9 @@ title: digital minimalism and death machines
 description: my workplace won't let me die. i've experienced four waves of layoffs in the one year and ten months i've been here now, and i haven't been laid off a single time. my coworkers (or i guess former coworkers now) were so happy to leave and finally be able to focus on their creative side projects without distraction now. i wonder what that's like.
 permalink: blog/posts/2025-08-30-digitalminimalism.html
 date: 2025-08-30
+tags:
+- update
+- reference
 ---
 my workplace won't let me die. i've experienced four waves of layoffs in the one year and ten months i've been here now, and i haven't been laid off a single time. my coworkers (or i guess former coworkers now) were so happy to leave and finally be able to focus on their creative side projects without distraction now. i wonder what that's like.
 

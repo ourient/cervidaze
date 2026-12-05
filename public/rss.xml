@@ -3,18 +3,11 @@
   <title>cervidaze</title>
   <subtitle>a personal repository lovingly created by a writer of many varieties.</subtitle>
   <link href="https://cervidaze.me/rss.xml" rel="self" />
-  <updated>2026-07-27T02:31:28Z</updated>
+  <updated>2026-07-26T00:00:00Z</updated>
   <id>https://cervidaze.me/</id>
   <author>
     <name>reyn</name>
   </author>
-  <entry>
-    <title></title>
-    <content type="html"></content>
-    <link href="https://cervidaze.me/blog/posts/" />
-    <updated>2026-07-27T02:31:28Z</updated>
-    <id>https://cervidaze.me/blog/posts/</id>
-  </entry>
   <entry>
     <title>a day is a year</title>
     <content type="html">my maternal grandmother passed away softly yesterday at 1:47 am. she gave us a lot of time to make peace with it.</content>
@@ -142,7 +135,7 @@
     <id>https://cervidaze.me/blog/posts/2023-11-14-unrelated.html</id>
   </entry>
   <entry>
-    <title>stage four ovaria/complex ptsd</title>
+    <title>stage four ovarian/complex ptsd</title>
     <content type="html">Our odds have slightly improved. It&#39;s not pancreatic cancer, which is almost always terminal. It&#39;s ovarian, which is less terminal. She has a tumor the size of a chicken’s egg resting in her abdomen, and that cancer has metastasized into her lungs. Apparently, that doesn’t kill someone as much as a tumor the size of an almond in the pancreas.</content>
     <link href="https://cervidaze.me/blog/posts/2023-10-09-stagefour.html" />
     <updated>2023-10-09T00:00:00Z</updated>
