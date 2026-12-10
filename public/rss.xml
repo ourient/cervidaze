@@ -3,11 +3,18 @@
   <title>cervidaze</title>
   <subtitle>a personal repository lovingly created by a writer of many varieties.</subtitle>
   <link href="https://cervidaze.me/rss.xml" rel="self" />
-  <updated>2026-07-26T00:00:00Z</updated>
+  <updated>2026-10-06T00:00:00Z</updated>
   <id>https://cervidaze.me/</id>
   <author>
     <name>reyn</name>
   </author>
+  <entry>
+    <title></title>
+    <content type="html"></content>
+    <link href="https://cervidaze.me/blog/posts/" />
+    <updated>2026-10-06T00:00:00Z</updated>
+    <id>https://cervidaze.me/blog/posts/</id>
+  </entry>
   <entry>
     <title>a day is a year</title>
     <content type="html">my maternal grandmother passed away softly yesterday at 1:47 am. she gave us a lot of time to make peace with it.</content>
