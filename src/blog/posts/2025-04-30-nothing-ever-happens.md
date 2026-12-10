@@ -3,6 +3,8 @@ title: nothing ever happens
 description: i haven't been extremely online lately—mostly because my cats get extremely upset when i keep myself in the office for too long. it's been about half a year since i've basically left all social media, and it's been quiet. i also ran out of online distractions to occupy myself with, which led to me finally jailbreaking both my kindle and my 3DS for fun. i just completed pokemon black 2 at the 72-hour mark, and i have yet to look back.
 date: 2025-04-30
 permalink: blog/posts/2025-04-30-nothing-ever-happens.html
+tags:
+- update
 ---
 <p>i haven&apos;t been extremely online lately&mdash;mostly because my cats get extremely upset when i keep
 myself in the office for too long. it&apos;s been about half a year since i&apos;ve basically left all

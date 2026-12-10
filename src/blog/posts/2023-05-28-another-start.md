@@ -4,6 +4,8 @@ title: another start
 description: OUR STILLNESS was a writing project I began when I was 16 years old in my sophomore year of high school, back when I had too many thoughts to write down and not enough of an audience to read them. I am 22 now, freshly graduated and about to take a hiatus from work and academic projects as I have just graduated from university. I&rsquo;ve made the decision to continue writing for OUR STILLNESS but am hosting it here instead of its previous home on Weebly.
 permalink: blog/posts/2023-05-28-another-start.html
 date: 2023-05-28
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 

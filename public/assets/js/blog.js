@@ -232,10 +232,10 @@ function formatPostLink(post) {
 	return `<li><time>${post.filename.slice(0, 10)}</time>: <a href="${rootPath}/posts/${post.filename}">${post.title}</a></li>`;
 }
 
-// convert tag to HTML id/link hash
-function formatTagHash(tag) {
-	return `--${tag.replaceAll(/\s+/g, `-`)}`;
-}
+// // convert tag to HTML id/link hash
+// function formatTagHash(tag) {
+// 	return `--${tag.replaceAll(/\s+/g, `-`)}`;
+// }
 
 /* ------------------
 	HEADER/FOOTER
@@ -255,31 +255,31 @@ if (latestPosts) latestPosts.innerHTML = posts.slice(0, latestPostsCutoff).map(f
 const allPosts = document.getElementById(`all-posts`);
 if (allPosts) allPosts.innerHTML = posts.map(formatPostLink).join(``);
 
-// build tag list and list posts by tag on tags page
-const tagsList = document.getElementById(`tag-index`);
-if (tagsList) {
-	const postsByTag = {};
+// // build tag list and list posts by tag on tags page
+// const tagsList = document.getElementById(`tag-index`);
+// if (tagsList) {
+// 	const postsByTag = {};
 
-	// for each tag, make a set of indices of posts with that tag
-	posts.forEach((post, i) => post.tags.forEach(tag => {
-		postsByTag[tag] ??= new Set();
-		postsByTag[tag].add(i);
-	}));
+// 	// for each tag, make a set of indices of posts with that tag
+// 	posts.forEach((post, i) => post.tags.forEach(tag => {
+// 		postsByTag[tag] ??= new Set();
+// 		postsByTag[tag].add(i);
+// 	}));
 
-	tagsList.innerHTML = Object.entries(postsByTag).map(([tag, postIndices]) => `
-	<li id="${formatTagHash(tag)}">
-		<details>
-			<summary>${tag}</summary>
-			<ol class="post-list" reversed>${[...postIndices].map(i => formatPostLink(posts[i])).join(``)}</ol>
-		</details>
-	</li>
-	`).join(``);
+// 	tagsList.innerHTML = Object.entries(postsByTag).map(([tag, postIndices]) => `
+// 	<li id="${formatTagHash(tag)}">
+// 		<details>
+// 			<summary>${tag}</summary>
+// 			<ol class="post-list" reversed>${[...postIndices].map(i => formatPostLink(posts[i])).join(``)}</ol>
+// 		</details>
+// 	</li>
+// 	`).join(``);
 
-	// if URL includes hash with tag name, open its post list
-	if (location.hash.length > 0) {
-		const selectedTag = document.getElementById(location.hash.slice(1));
-		if (selectedTag) selectedTag.querySelector(`details`).open = true;
-	}
+// 	// if URL includes hash with tag name, open its post list
+// 	if (location.hash.length > 0) {
+// 		const selectedTag = document.getElementById(location.hash.slice(1));
+// 		if (selectedTag) selectedTag.querySelector(`details`).open = true;
+// 	}
 }
 
 /* --------------

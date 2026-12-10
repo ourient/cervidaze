@@ -4,6 +4,8 @@ title: don't forget the l-theanine
 description: Another sleepless night—I switched from melatonin to magnesium, but it can only do so much. It's 6 am.
 date: 2024-06-02
 permalink: blog/posts/2024-06-02-dontforget.html
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 <p>Another sleepless night&mdash;I switched from melatonin to magnesium, but it can only do so much. It's 6

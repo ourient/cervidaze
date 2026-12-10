@@ -4,6 +4,8 @@ title: post grad sad
 description: I was hoping that life would be a little calmer by now, but my hopes seem to be a bit crushed for the time being&mdash;my doctor inexplicably denied my Zoloft refill right before I only had a couple days&rsquo; worth left.
 permalink: blog/posts/2023-05-28-postgradsad.html
 date: 2023-05-28
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 <p>I was hoping that life would be a little calmer by now, but my hopes seem to be a bit crushed for the

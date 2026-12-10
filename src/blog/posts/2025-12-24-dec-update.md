@@ -3,6 +3,8 @@ title: december 2025 (site anniversary, updates)
 description:
 date: 2025-12-24
 permalink: blog/posts/2025-12-24-dec-update.html
+tags:
+- update
 ---
 
 it's been officially one year since i've launched cervidaze. i originally joined the indie web as an escape from social media after the 2024 election—i was pretty vitriolic online and spent most of my time writing numerous rants that responded to (in hindsight, petty) arguments that i was frequently exposed to. it was not a very pleasant online experience.

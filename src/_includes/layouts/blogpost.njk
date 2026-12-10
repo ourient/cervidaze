@@ -9,7 +9,13 @@
 	<main class="border main--padding">
 		<h1>{{title}}</h1>
 		<time id="post-date">{{ date | topDate }}</time>
-		<ul id="post-tags" class="flex-list"></ul>
+		<ul id="post-tags">
+		{% for tag in tags %}
+			<li>
+			<a href="/blog/tags#tag-{{ tag | slugify }}">{{ tag }}</a>
+			</li>
+		{% endfor %}
+		</ul>
 
 		{{ content | safe }}
 	</main>

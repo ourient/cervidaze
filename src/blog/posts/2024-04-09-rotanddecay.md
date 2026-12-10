@@ -4,6 +4,8 @@ title: the difference between rot and decay
 description: Something I've been thinking about recently is how my dad has always been recording home videos of my sister and I. Even now, though the mediums have definitely changed.
 date: 2024-04-09
 permalink: blog/posts/2024-04-09-rotanddecay.html
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 <p>Something I&apos;ve been thinking about recently is how my dad has always been recording home videos of

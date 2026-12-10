@@ -4,6 +4,7 @@ title: on hiatus, change, and grief again
 description: i'm alive and i have made it to the end of july. i'm about eight weeks post-op from top surgery. my girlfriend and i recently celebrated four years together. my band is recording our first album. lots of things to wait for and lots of things to look forward to.
 permalink: blog/posts/2025-07-25-hiatuschangegriefagain.html
 date: 2025-07-25
+tags: update
 ---
 
 i'm alive and i have made it to the end of july. i'm about eight weeks post-op from top surgery. my girlfriend and i recently celebrated four years together. my band is recording our first album. lots of things to wait for and lots of things to look forward to.

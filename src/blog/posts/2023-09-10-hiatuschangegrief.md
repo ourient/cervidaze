@@ -4,6 +4,8 @@ title: on hiatus, change, grief
 description: This break is taking a bit longer than I’d like. Emails and emails of “Unfortunately, we’re moving on with someone else” and “We hope you continue to keep in touch” have forced me to sit with myself in the uncomfortable and humiliating silence of my one-bedroom apartment—one that we’ve been trying to get out of since May.
 permalink: blog/posts/2023-09-10-hiatuschangegrief.html
 date: 2023-09-10
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 <p>This break is taking a bit longer than I&rsquo;d like. Emails and emails of &ldquo;Unfortunately,

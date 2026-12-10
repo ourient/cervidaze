@@ -4,6 +4,8 @@ title: unrelated but it's the anniversary of my dog's death
 description: The sun is setting at 5 pm now, but I didn’t notice until this week because I’ve been waking up at 3 pm these past few days. I optimistically thought that these would be the last few days I sleep and wake up at god-awful times—I officially began my 9 to 5 lifestyle yesterday—but it's almost 3 am and I am very awake.
 date: 2023-11-14
 permalink: blog/posts/2023-11-14-unrelated.html
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 <p>The sun is setting at 5 pm now, but I didn&rsquo;t notice until this week because I&rsquo;ve been waking

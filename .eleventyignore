@@ -4,3 +4,4 @@ src/interests/drafts/
 src/media/drafts/
 src/links/drafts/
 src/assets/images/photos/**/source/
+src/blog/_template.md

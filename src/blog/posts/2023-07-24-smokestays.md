@@ -4,6 +4,8 @@ title: the smoke stays for a bit
 description: I allow myself one herbal cigarette per month. I don&apos;t even smoke as a habit&mdash;I just wanted to see if I could do it. I think it takes more discipline to smoke only one cigarette a month than it takes to smoke none at all. I think the real habit that needs to be cut back is my scrutinizing adherence to self-imposed tests of will.
 permalink: blog/posts/2023-07-24-smokestays.html
 date: 2023-07-24
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 <p>I allow myself one herbal cigarette per month. I don&apos;t even smoke as a habit&mdash;I just wanted to

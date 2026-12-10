@@ -4,6 +4,8 @@ title: i know when fall is here
 description: this month has been kind to me. my girlfriend and i went to san diego for a much needed respite from our usual obligations. everything was great up until the point where i caught COVID despite taking as many precautions as i could. it's the first time i caught it in three years, so i guess it wasn't for nothing. the COVID itself (likely the status variant) was not terribly agonizing, but past experiences with ME/CFS that debilitated me for months has made me terribly afraid of developing long COVID and having ME/CFS flare ups again.
 permalink: blog/posts/2025-09-28-iknowwhenfallishere.html
 date: 2025-09-28
+tags:
+- update
 ---
 this month has been kind to me. my girlfriend and i went to san diego for a much needed respite from our usual obligations. everything was great up until the point where i caught COVID despite taking as many precautions as i could. it's the first time i've caught it in three years, so i guess it wasn't for nothing. the COVID itself (likely the stratus variant) was not terribly agonizing, but past experiences with ME/CFS that debilitated me for months has made me terribly afraid of developing long COVID and having ME/CFS flare ups again.
 

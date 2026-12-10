@@ -3,6 +3,8 @@ title: hello again
 description: it has been a while since i've updated about anything in regards to my life. it would be insane to try to list it all out here since a good six months have elapsed since my last post, but i guess i can still try.
 date: 2024-12-26
 permalink: blog/posts/2024-12-26-hello-again.html
+tags:
+- update
 ---
 <p>it has been a while since i've updated about anything in regards to my life. it would be insane to try to
 list it all out here since a good six months have elapsed since my last post, but i guess i can still

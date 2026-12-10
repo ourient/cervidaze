@@ -24,14 +24,35 @@ module.exports = function (eleventyConfig) {
   // Load the RSS plugin
   eleventyConfig.addPlugin(pluginRss);
 
-  // Add the filter "topDate" to simplify the way blog dates are presented at the top of blog posts
-  eleventyConfig.addFilter('topDate', (dateObj) => {
-    return DateTime.fromJSDate(dateObj, { zone: "utc" }).toFormat(
-      'L/dd/yy'
-    );
-
   // Load the auto cache buster plugin
   eleventyConfig.addPlugin(eleventyAutoCacheBuster);
+
+  // Add the filter "topDate" to simplify the way blog dates are presented at the top of blog posts
+  eleventyConfig.addFilter('topDate', (dateObj) => {
+    return DateTime.fromJSDate(dateObj, { zone: "utc" }).toLocaleString(DateTime.DATE_MED)
+  });
+
+  // Collect all posts that are markdown files in /src/blog/posts
+  eleventyConfig.addCollection('posts', collection => {
+      return [...collection.getFilteredByGlob('./src/blog/posts/*.md')].reverse();
+    });
+
+  // Returns an array of tag names
+  eleventyConfig.addCollection('categories', collection => {
+    const gatheredTags = [];
+
+    // Go through every piece of content and grab the tags
+    collection.getAll().forEach(item => {
+      if (item.data.tags) {
+        if (typeof item.data.tags === 'string') {
+          gatheredTags.push(item.data.tags);
+        } else {
+          item.data.tags.forEach(tag => gatheredTags.push(tag));
+        }
+      }
+    });
+
+    return [...new Set(gatheredTags)];
   });
 
   return {

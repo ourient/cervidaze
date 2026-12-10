@@ -3,6 +3,8 @@ title: mid-twenties
 description: i had my friend sign my will and advance directive a few weeks ago. it wasn't for any particular reason. i just wanted to have them ready in case anything were to suddenly happen and make me unable to speak for myself.
 date: 2025-02-25
 permalink: blog/posts/2025-02-25-mid-twenties.html
+tags:
+- update
 ---
 <p>i had my friend sign my will and advance directive a few weeks ago. it wasn&apos;t for any particular
 reason. i just wanted to have them ready in case anything were to suddenly happen and make me unable to

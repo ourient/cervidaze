@@ -4,6 +4,8 @@ title: stage four ovarian/complex ptsd
 description: Our odds have slightly improved. It's not pancreatic cancer, which is almost always terminal. It's ovarian, which is less terminal. She has a tumor the size of a chicken’s egg resting in her abdomen, and that cancer has metastasized into her lungs. Apparently, that doesn’t kill someone as much as a tumor the size of an almond in the pancreas.
 permalink: blog/posts/2023-10-09-stagefour.html
 date: 2023-10-09
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 <p>Our odds have slightly improved. It&apos;s not pancreatic cancer, which is almost always terminal.

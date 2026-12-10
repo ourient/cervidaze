@@ -4,6 +4,8 @@ title: they found a three centimeter tumor in her pancreas
 description: When I was 16 and didn't know what depressive episodes were, I bought a self-help book titled How to Be Happy (Or at Least Less Sad). I got home from school on the day the book was delivered and found it graffitied in my mom's handwriting with the words, “Just be happy.” I think there couldn't be a more accurate way to describe how my mother handles—or doesn't handle—immense suffering.
 permalink: blog/posts/2023-09-21-threecentimetertumor.html
 date: 2023-09-21
+tags:
+- our stillness
 ---
 <p><small><em>note: this post was originally from our stillness, a now defunct blogging project.</em></small></p>
 <p>When I was 16 and didn&apos;t know what depressive episodes were, I bought a self-help book titled How to
