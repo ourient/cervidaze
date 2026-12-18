@@ -21,7 +21,10 @@
 	</main>
 	<div id="c_widget"></div>
 	<script src="/assets/js/comment-widget.js"></script>
-	<div id="post-nav"></div>
+	{# <div id="post-nav"></div> #}
+	<div id="post-nav">
+		{% include "partials/postnav.njk" %}
+	</div>
 </div>
 
 <footer>

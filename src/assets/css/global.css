@@ -91,6 +91,11 @@ hr {
     flex-wrap: wrap;
 }
 
+.space-between {
+    display: flex;
+    justify-content: space-between;
+}
+
 .flex-wrap--gap {
     display: flex;
     flex-wrap: wrap;
@@ -111,6 +116,10 @@ hr {
 .center-x {
     display: block;
     margin: 0 auto;
+}
+
+.text-right {
+    text-align: right;
 }
 
 .space-evenly {
@@ -159,6 +168,10 @@ hr {
 
 .no-margin {
     margin: 0;
+}
+
+.no-padding {
+    padding: 0;
 }
 
 .padding-inline {
@@ -1025,7 +1038,7 @@ article>header {
     }
 }
 
-#post-nav>ul {
+/* #post-nav>ul {
     margin-top: 2.4rem;
     display: -ms-grid;
     display: grid;
@@ -1036,11 +1049,7 @@ article>header {
     -webkit-padding-start: 0;
     padding-inline-start: 0;
     list-style-type: "";
-
-    &>:last-child {
-        text-align: right;
-    }
-}
+} */
 
 
 

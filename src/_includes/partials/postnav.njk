@@ -1,0 +1,22 @@
+{# ref: https://mattmcadams.com/posts/2024/11ty-prev-next-links/ #}
+
+{% set previousPost = collections.posts | reverse | getPreviousCollectionItem %}
+{% set nextPost = collections.posts | reverse | getNextCollectionItem %}
+
+{% if previousPost or nextPost %}
+<div>
+        <ul class="no-bullets no-margin no-padding space-between">
+            {% if previousPost %}
+            <li class="no-margin">
+                <a href="{{ previousPost.url }}">← {{ previousPost.data.title }}</a>
+            </li>
+            {% endif %}
+
+            {% if nextPost %}
+            <li class="no-margin">
+                <a href="{{ nextPost.url }}">{{ nextPost.data.title }} →</a>
+            </li>
+            {% endif %}
+        </ul>
+</div>
+{% endif %}

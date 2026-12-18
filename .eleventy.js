@@ -32,6 +32,12 @@ module.exports = function (eleventyConfig) {
     return DateTime.fromJSDate(dateObj, { zone: "utc" }).toLocaleString(DateTime.DATE_MED)
   });
 
+  // Add the filter "latestFive" to collect top five most recent posts
+    eleventyConfig.addFilter("getLatestFive", function(value) {
+    const converted = value.slice(0, 5);
+    return converted;
+  });
+
   // Collect all posts that are markdown files in /src/blog/posts
   eleventyConfig.addCollection('posts', collection => {
       return [...collection.getFilteredByGlob('./src/blog/posts/*.md')].reverse();
@@ -41,16 +47,16 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection('categories', collection => {
     const gatheredTags = [];
 
-    // Go through every piece of content and grab the tags
-    collection.getAll().forEach(item => {
-      if (item.data.tags) {
-        if (typeof item.data.tags === 'string') {
-          gatheredTags.push(item.data.tags);
-        } else {
-          item.data.tags.forEach(tag => gatheredTags.push(tag));
-        }
+  // Go through every piece of content and grab the tags
+  collection.getAll().forEach(item => {
+    if (item.data.tags) {
+      if (typeof item.data.tags === 'string') {
+        gatheredTags.push(item.data.tags);
+      } else {
+        item.data.tags.forEach(tag => gatheredTags.push(tag));
       }
-    });
+    }
+  });
 
     return [...new Set(gatheredTags)];
   });
