@@ -19,7 +19,7 @@ module.exports = function (eleventyConfig) {
 
   // This will copy this folder to the output without modifying it at all
   eleventyConfig.addPassthroughCopy("src/assets");
-    eleventyConfig.addPassthroughCopy("src/blog/images");
+  eleventyConfig.addPassthroughCopy("src/blog/images");
 
   // Load the RSS plugin
   eleventyConfig.addPlugin(pluginRss);
@@ -38,28 +38,10 @@ module.exports = function (eleventyConfig) {
     return converted;
   });
 
-  // Collect all posts that are markdown files in /src/blog/posts
+  // Collect all markdown files in /src/blog/posts into "posts" category and reverse the order
   eleventyConfig.addCollection('posts', collection => {
       return [...collection.getFilteredByGlob('./src/blog/posts/*.md')].reverse();
     });
-
-  // Returns an array of tag names
-  eleventyConfig.addCollection('categories', collection => {
-    const gatheredTags = [];
-
-  // Go through every piece of content and grab the tags
-  collection.getAll().forEach(item => {
-    if (item.data.tags) {
-      if (typeof item.data.tags === 'string') {
-        gatheredTags.push(item.data.tags);
-      } else {
-        item.data.tags.forEach(tag => gatheredTags.push(tag));
-      }
-    }
-  });
-
-    return [...new Set(gatheredTags)];
-  });
 
   return {
     // This defines the input and output directories

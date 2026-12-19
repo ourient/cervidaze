@@ -806,6 +806,18 @@ input[type=range]::-moz-range-thumb {
 
 /* BLOG SHIT */
 
+.post-list {
+    -webkit-padding-start: var(--gap);
+    padding-inline-start: var(--gap);
+    list-style-type: "";
+    text-indent: calc(-1 * var(--gap));
+    font-size: var(--interface-font-size);
+
+    li {
+        margin-bottom: 0.8rem;
+    }
+}
+
 #post-date {
     margin-left: 2.4rem;
 }
@@ -985,6 +997,7 @@ input[type=range]::-moz-range-thumb {
     margin-right: 0.25rem;
     margin-left: 0.25rem;
 }
+
 
 
 /* MEDIA QUERY SHIT */

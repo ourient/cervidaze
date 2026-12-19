@@ -17,7 +17,7 @@ permalink: /blog/index.html
 	and unsubscribe to emails from me.</p>
 <hr>
 <h2>recent posts</h2>
-<ol id="latest-posts" class="post-list">
+<ol class="post-list">
 		{% for post in collections.posts | getLatestFive %}
                 <li>
                     {{ post.date | topDate }}: <a href="{{ post.url }}">{{ post.data.title }}</a>
