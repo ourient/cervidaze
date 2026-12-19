@@ -12,7 +12,7 @@
 		<ul id="post-tags">
 		{% for tag in tags %}
 			<li>
-			<a href="/blog/tags#tag-{{ tag | slugify }}">{{ tag }}</a>
+			<a href="/blog/tags#{{ tag | slugify }}">{{ tag }}</a>
 			</li>
 		{% endfor %}
 		</ul>
@@ -21,8 +21,7 @@
 	</main>
 	<div id="c_widget"></div>
 	<script src="/assets/js/comment-widget.js"></script>
-	{# <div id="post-nav"></div> #}
-	<div id="post-nav">
+	<div>
 		{% include "partials/postnav.njk" %}
 	</div>
 </div>
@@ -30,6 +29,5 @@
 <footer>
 	{% include "partials/footer.njk" %}
 </footer>
-<script src="/assets/js/blog.js"></script>
 
 {% endblock %}
