@@ -3,7 +3,7 @@
   <title>cervidaze</title>
   <subtitle>a personal repository lovingly created by a writer of many varieties.</subtitle>
   <link href="https://cervidaze.me/rss.xml" rel="self" />
-  <updated>2026-07-26T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <id>https://cervidaze.me/</id>
   <author>
     <name>reyn</name>
@@ -175,6 +175,13 @@
     <link href="https://cervidaze.me/blog/posts/2026-07-26-adayisayear.html" />
     <updated>2026-07-26T00:00:00Z</updated>
     <id>https://cervidaze.me/blog/posts/2026-07-26-adayisayear.html</id>
+  </entry>
+  <entry>
+    <title>december again</title>
+    <content type="html"></content>
+    <link href="https://cervidaze.me/blog/posts/2026-12-20-december-again.html" />
+    <updated>2026-12-20T00:00:00Z</updated>
+    <id>https://cervidaze.me/blog/posts/2026-12-20-december-again.html</id>
   </entry>
   <item>
     <guid>https://cervidaze.me/blog/posts/2025-04-30-nothing-ever-happens</guid>
