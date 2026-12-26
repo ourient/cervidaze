@@ -3,7 +3,7 @@
   <title>cervidaze</title>
   <subtitle>a personal repository lovingly created by a writer of many varieties.</subtitle>
   <link href="https://cervidaze.me/rss.xml" rel="self" />
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <id>https://cervidaze.me/</id>
   <author>
     <name>reyn</name>
@@ -177,11 +177,11 @@
     <id>https://cervidaze.me/blog/posts/2026-07-26-adayisayear.html</id>
   </entry>
   <entry>
-    <title>december again</title>
-    <content type="html"></content>
-    <link href="https://cervidaze.me/blog/posts/2026-12-20-december-again.html" />
-    <updated>2026-12-20T00:00:00Z</updated>
-    <id>https://cervidaze.me/blog/posts/2026-12-20-december-again.html</id>
+    <title>december again (update)</title>
+    <content type="html">hello. it&#39;s good to be back. i&#39;m writing this as i wait for my computer to finish backing up my files for like the hundredth time. my SSD, which had been suffering various abuses from me for the past five years, began falling apart and nearly bricked my entire PC. what ensued involved a month&#39;s long pursuit of scouring reddit threads and stack overflow pages to teach myself enough system recovery to salvage whatever i could.</content>
+    <link href="https://cervidaze.me/blog/posts/2026-12-26-december-again.html" />
+    <updated>2026-12-26T00:00:00Z</updated>
+    <id>https://cervidaze.me/blog/posts/2026-12-26-december-again.html</id>
   </entry>
   <item>
     <guid>https://cervidaze.me/blog/posts/2025-04-30-nothing-ever-happens</guid>
