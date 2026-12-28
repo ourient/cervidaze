@@ -32,6 +32,11 @@ module.exports = function (eleventyConfig) {
     return DateTime.fromJSDate(dateObj, { zone: "utc" }).toLocaleString(DateTime.DATE_MED)
   });
 
+    // Add the filter "timestamp" to simplify date objects to date and time
+  eleventyConfig.addFilter('timestamp', (dateObj) => {
+    return DateTime.fromJSDate(dateObj, { zone: "pst" }).toLocaleString(DateTime.DATETIME_MED_WITH_SECONDS)
+  });
+
   // Add the filter "latestFive" to collect top five most recent posts
     eleventyConfig.addFilter("getLatestFive", function(value) {
     const converted = value.slice(0, 5);
