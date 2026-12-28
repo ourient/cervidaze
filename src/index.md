@@ -68,6 +68,7 @@ permalink: /index.html
         <h2>changelog</h2>
         <div class="changelog rounded scrollbar main-background card-background-light">
             <ul class="no-bullets">
+                <li>12/26/26<br>new blog post;<br>refactored /blog for consistency</li>
                 <li>7/24/26<br>changed layout design;<br>new site banners
                 <li>7/22/26<br>added neighbors
                 <li>6/30/26<br>new blog post
