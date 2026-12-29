@@ -47,7 +47,7 @@ body {
 
 .container {
     max-width: 1150px;
-    margin: 10em auto;
+    margin: 10em auto 4em;
 }
 
 img {
@@ -76,6 +76,9 @@ hr {
 }
 
 /* UTILITY SHIT */
+.inline {
+    display: inline;
+}
 
 .flex {
     display: flex;
@@ -560,6 +563,7 @@ select {
     img {
         display: flex;
         max-width: 88px;
+        height: auto;
         margin: 0.2rem;
     }
 }
