@@ -47,11 +47,9 @@ permalink: /index.html
     </main>
     <aside class="short short-mobile narrow border right-side scrollbar order-last">
         <h2>status</h2>
-        <div class="rounded main-background card-background-light" id="statuscafe">
-            <div id="statuscafe-username"></div>
-            <div id="statuscafe-content"></div>
-        </div>
-        <script src="https://status.cafe/current-status.js?name=ourient" defer></script>
+            {% for post in collections.mini | reverse | getLatestOne %}
+                {% include "partials/status.njk" %}
+            {% endfor %}
         <br>
         <h2>site buttons</h2>
         <div class="site-button">

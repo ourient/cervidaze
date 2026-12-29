@@ -3,9 +3,10 @@ title: tags
 layout: layouts/blog.njk
 permalink: blog/tags.html
 ---
-<main class="border">
+<div class="flex">
+<main class="border tall scrollbar">
 
-## tags
+# tags
 
 <details>
 <summary>updates</summary>
@@ -34,3 +35,7 @@ permalink: blog/tags.html
 </ul>
 </details>
 </main>
+<aside class="border right-side tall short-mobile card-background scrollbar order-last">
+	{% include "partials/minifeed.njk" %}
+</aside>
+</div>

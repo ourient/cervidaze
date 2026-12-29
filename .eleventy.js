@@ -34,7 +34,7 @@ module.exports = function (eleventyConfig) {
 
     // Add the filter "timestamp" to simplify date objects to date and time
   eleventyConfig.addFilter('timestamp', (dateObj) => {
-    return DateTime.fromJSDate(dateObj, { zone: "pst" }).toLocaleString(DateTime.DATETIME_MED_WITH_SECONDS)
+    return DateTime.fromJSDate(dateObj, { zone: "pst" }).toLocaleString(DateTime.DATETIME_SHORT)
   });
 
   // Add the filter "latestFive" to collect top five most recent posts
@@ -42,11 +42,17 @@ module.exports = function (eleventyConfig) {
     const converted = value.slice(0, 5);
     return converted;
   });
+  
+  // Add the filter "latestOne" to collect most recent post
+  eleventyConfig.addFilter("getLatestOne", function(value) {
+    const converted = value.slice(0, 1);
+    return converted;
+  });
 
   // Collect all markdown files in /src/blog/posts into "posts" category and reverse the order
   eleventyConfig.addCollection('posts', collection => {
-      return [...collection.getFilteredByGlob('./src/blog/posts/*.md')].reverse();
-    });
+    return [...collection.getFilteredByGlob('./src/blog/posts/*.md')].reverse();
+  });
 
   return {
     // This defines the input and output directories
