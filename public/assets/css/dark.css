@@ -59,7 +59,7 @@ section {
     
     img {
         opacity: 88%;
-        filter: contrast(98%) saturate(86%);
+        filter: contrast(90%) saturate(80%) brightness(1);
     }
 }
 

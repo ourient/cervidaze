@@ -18,7 +18,7 @@ permalink: /about.html
 </main>
 
 <aside class="border card-background tall right-side order-one" id="connect">
-  <img class="rounded center" src="assets/media/images/photos/self_portrait.png" loading="lazy" alt="a blurry self portrait of reyn sitting on a chair and smiling">
+  <img class="rounded center pointer" src="assets/media/images/photos/self_portrait.png" loading="lazy" alt="a blurry self portrait of reyn sitting on a chair and smiling">
   <br><br>
   <h2>connect</h2>
   <div class="padding-inline">
