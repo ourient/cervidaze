@@ -16,7 +16,7 @@ permalink: /credits.html
   <div class="column border main-background">
     <h2>tools/assets</h2>
       <p>
-        i use <a href="https://code.visualstudio.com/" target="_blank">visual studio code</a> and <a href="https://renkotsuban.neocities.org/posts/2023-11-15-Migrating-to-Eleventy" target="_blank">11ty</a> to code my site and then deploy it to <a href="https://neocities.org/" target="_blank"> neocities</a>.
+        i use <a href="https://code.visualstudio.com/" target="_blank">visual studio code</a> and <a href="https://renkotsuban.com/posts/2025-07-25-Updates-to-the-Eleventy-guide.html" target="_blank">11ty</a> to code my site and then deploy it to <a href="https://neocities.org/" target="_blank"> neocities</a>.
       </p>
       <p>
         the header font is <a href="https://velvetyne.fr/fonts/resistance/" target="_blank">résistance</a>, and the body font is <a href="https://www.1001fonts.com/cmu-font.html" target="_blank">computer modern</a>.

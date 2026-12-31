@@ -114,8 +114,8 @@ permalink: /about.html
       alt="a button that says &quot;another brilliant mind ruined by higher education&quot;">
     <img src="assets/media/images/graphics/buttons/gaypeople.jpg" loading="lazy"
       alt="a button that says &quot;gay people&quot;">
-    <img src="assets/media/images/graphics/buttons/no-button.gif" loading="lazy"
-      alt="a button that says &quot;this site has no button&quot;">
+    <img src="assets/media/images/graphics/buttons/i-np.gif" loading="lazy"
+      alt="a button that says &quot;this site is 100%...&quot;">
   </div>
   </div>
   <div class="slideshow flex-start space-evenly">
@@ -135,8 +135,6 @@ permalink: /about.html
       alt="don't cry because it's over, attack. attack everything around you. do spin attacks">
     <img class="narrow pointer" src="assets/media/images/graphics/misc/tumblr4.png" loading="lazy"
       alt="nothing bottom jeans and boots with the nothing">
-    <img class="narrow pointer" src="assets/media/images/graphics/misc/tumblr6.png" loading="lazy"
-      alt="be born. try to be a good person. morality is determined by social actors with their own motivations and access to power. goodness is merely a shifting social approximation with no precise center or meaning. still try to be a good person. get punished anyways. die">
     <img class="narrow pointer" src="assets/media/images/graphics/misc/live.jpg" loading="lazy"
       alt="if you are transgender you have to live. if you accomplish something else then good. if you accomplish nothing else then good. but you have to live">
     <img class="thin pointer" src="assets/media/images/graphics/misc/nihilism.jpeg" loading="lazy"
